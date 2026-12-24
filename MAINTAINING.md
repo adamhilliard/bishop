@@ -33,6 +33,8 @@ build_package.py                     builds the handoff zip
 
 > **`/plugin` does not run in the desktop app's chat box.** It answers "isn't available in this environment." Every install doc must say so, and must lead with the desktop Plugins screen. Two rounds of published instructions got this wrong (2026-09-02).
 >
+> **Check every install step against a current screenshot of the desktop app before publishing it.** The README isn't proof of what the app shows, and a stale label is a dead end for a new user. Tell people to click **Sync** rather than press Enter: Enter can pick an autocompleted repo instead.
+>
 > **Open question, desktop marketplace add for non-owners.** A tester who does not own the repo reported that after adding the marketplace, Bishop (then listed as Bishop Job Search) did not appear in the list. Whether the desktop picker accepts a public repo the user doesn't own is undocumented, and it can't be tested from the maintainer's account (the picker autocompletes the maintainer's own repos). Until a non-owner confirms the desktop path end to end, every install doc carries the `bishop.zip` drop-in as the fallback.
 
 **`python build_package.py` still builds `bishop.zip`**, which stays useful for two things: attaching to a GitHub Release for people not installing from a marketplace, and `claude --plugin-dir bishop.zip` for a one-session trial. The zip is not committed; it's a release asset.

@@ -131,6 +131,7 @@ Deliberately not watermarked: the reference files, because Claude loads them int
 - **Running 2.0 searches update themselves at the weekly check** (`quality-audit.md` §2.1): it deletes the cycle prompt's outreach rebuild, adds the "Who you know" line, and says so under Fixed for you. Until that runs, `skills/outreach/scripts/build_page.py` stays as a placeholder that builds nothing and exits clean, so a cycle doesn't error on a missing file. **Delete the placeholder once 2.0 searches have had a weekly check,** in a later release.
 - **A user's existing board still opens,** since it's a self-contained file and their contacts live in their browser. It stops updating. The front door treats an `Outreach/` folder as retired, never offers to rebuild it, and still includes it in delete and archive.
 - **2.1.1:** a company deck's Job Description button stays readable whatever the company's brand color. It took its text color from the brand, and a dark brand disappeared into the navy top bar. It now uses the bar's own light text. A deck built earlier picks it up the next time it's rebuilt.
+- **2.1.2:** in the light theme, the labels not picked in a deck's Study/Test and Answer/Beats switches are readable. The navy top bar turned its labels light, but both switches kept the light theme's cream background. Those labels are dark again.
 
 ### 2.0.0
 

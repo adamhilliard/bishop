@@ -2508,6 +2508,18 @@ body.edit-mode [data-bank-id]:focus {
 .topbar .brand small {
   color: var(--bishop-dim);
 }
+/* The bar is always navy, so this link can't take the company's brand color: a dark one disappears. */
+.topbar .jd-link {
+  color: var(--bishop-ink);
+  background: var(--bishop-navy-2);
+  border-color: var(--rule-strong);
+}
+@media (hover: hover) and (pointer: fine) {
+  .topbar .jd-link:hover {
+    background: var(--bishop-rule);
+    border-color: var(--bishop-dim);
+  }
+}
 
 /* Speak (Study): a small button beside an answer box that dictates into it */
 .ans-sec.can-dictate {
